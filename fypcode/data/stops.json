@@ -1,0 +1,1652 @@
+[
+  {
+    "id": "1004144",
+    "name": "(M) AJ16 TRANSFORMER (OPP)",
+    "lat": 3.1899810027823,
+    "lng": 101.76114303605
+  },
+  {
+    "id": "1000575",
+    "name": "(M) AJ346 DEWAN SERBAGUNA AU5",
+    "lat": 3.2011059486184,
+    "lng": 101.75689181237
+  },
+  {
+    "id": "1000866",
+    "name": "(M) AJ379 GIANT ULU KELANG (OPP)",
+    "lat": 3.206217,
+    "lng": 101.752282
+  },
+  {
+    "id": "1004238",
+    "name": "(M) KL715 WISMA FELCRA",
+    "lat": 3.191181,
+    "lng": 101.732972
+  },
+  {
+    "id": "1002972",
+    "name": "(M) KL717 TAMAN SRI RAMPAI (BARAT)",
+    "lat": 3.1915695211838,
+    "lng": 101.72947181266
+  },
+  {
+    "id": "1000623",
+    "name": "(M) KL724 ITBM WANGSA MAJU (OPP)",
+    "lat": 3.18951233074,
+    "lng": 101.73506316042
+  },
+  {
+    "id": "1002626",
+    "name": "(M) KL750 SHELL WANGSA MAJU",
+    "lat": 3.1964796609795,
+    "lng": 101.74469474394
+  },
+  {
+    "id": "1001394",
+    "name": "(M) KL842 KELUMPUK TEMPUA",
+    "lat": 3.1874273947893,
+    "lng": 101.75613448493
+  },
+  {
+    "id": "1001387",
+    "name": "(M) KL845 KELUMPUK KUANG",
+    "lat": 3.187206,
+    "lng": 101.755806
+  },
+  {
+    "id": "1004244",
+    "name": "(M) KL902 PETRONAS JALAN GOMBAK",
+    "lat": 3.2125248686349,
+    "lng": 101.70820623726
+  },
+  {
+    "id": "1000397",
+    "name": "(M) KL904 BATU 5 GOMBAK",
+    "lat": 3.213358,
+    "lng": 101.711984
+  },
+  {
+    "id": "1001761",
+    "name": "AJ10 LOJI IWK",
+    "lat": 3.1879037937925,
+    "lng": 101.76030871743
+  },
+  {
+    "id": "1004143",
+    "name": "AJ11 TRANSFORMER",
+    "lat": 3.1908805190146,
+    "lng": 101.76089970243
+  },
+  {
+    "id": "1000529",
+    "name": "AJ12 DEWAN BAHASA PUSTAKA",
+    "lat": 3.1929667398259,
+    "lng": 101.76095404518
+  },
+  {
+    "id": "1000066",
+    "name": "AJ13 BENGKEL ALLY AZRAN",
+    "lat": 3.1948186532782,
+    "lng": 101.76092373513
+  },
+  {
+    "id": "1000067",
+    "name": "AJ14 BENGKEL ALLY AZRAN (OPP)",
+    "lat": 3.1951745250322,
+    "lng": 101.76116759694
+  },
+  {
+    "id": "1000530",
+    "name": "AJ15 DEWAN BAHASA PUSTAKA (OPP)",
+    "lat": 3.1928988655788,
+    "lng": 101.76118007038
+  },
+  {
+    "id": "1001090",
+    "name": "AJ17 LOJI IWK",
+    "lat": 3.1879299883652,
+    "lng": 101.76058368157
+  },
+  {
+    "id": "1006110",
+    "name": "AJ294 TAMAN LEMBAH KERAMAT",
+    "lat": 3.201588,
+    "lng": 101.752967
+  },
+  {
+    "id": "1001760",
+    "name": "AJ303 HAB BAS AU3",
+    "lat": 3.188704,
+    "lng": 101.759732
+  },
+  {
+    "id": "1003382",
+    "name": "AJ344 SMK SERI KERAMAT (OPP)",
+    "lat": 3.1971809646539,
+    "lng": 101.75946499323
+  },
+  {
+    "id": "1000042",
+    "name": "AJ345 SMK LEMBAH KERAMAT (OPP)",
+    "lat": 3.198614,
+    "lng": 101.759309
+  },
+  {
+    "id": "1002870",
+    "name": "AJ347 TAMAN LEMBAH KERAMAT",
+    "lat": 3.201432,
+    "lng": 101.752878
+  },
+  {
+    "id": "1000181",
+    "name": "AJ348 TASKA PASTI ILMI (OPP)",
+    "lat": 3.2040785623068,
+    "lng": 101.75183927523
+  },
+  {
+    "id": "1000865",
+    "name": "AJ349 GIANT ULU KELANG",
+    "lat": 3.2068730797356,
+    "lng": 101.75225081977
+  },
+  {
+    "id": "1003410",
+    "name": "AJ351 SMK TAMAN MELAWATI",
+    "lat": 3.2148546138065,
+    "lng": 101.75039678309
+  },
+  {
+    "id": "1002231",
+    "name": "AJ352 TAMAN MELAWATI A (UTARA)",
+    "lat": 3.2179314340885,
+    "lng": 101.74863097761
+  },
+  {
+    "id": "1000663",
+    "name": "AJ353 TAMAN MELAWATI A (UTARA)",
+    "lat": 3.2216203339928,
+    "lng": 101.74813730306
+  },
+  {
+    "id": "1003663",
+    "name": "AJ356 SK TAMAN MELAWATI",
+    "lat": 3.2242819151825,
+    "lng": 101.74735161866
+  },
+  {
+    "id": "1003827",
+    "name": "AJ357 TADIKA WATI",
+    "lat": 3.225163,
+    "lng": 101.748794
+  },
+  {
+    "id": "1000852",
+    "name": "AJ358 TAMAN MELAWATI H",
+    "lat": 3.228459,
+    "lng": 101.748052
+  },
+  {
+    "id": "1001259",
+    "name": "AJ359 HENTIAN TAMAN MELAWATI",
+    "lat": 3.227956,
+    "lng": 101.745649
+  },
+  {
+    "id": "1000355",
+    "name": "AJ360 TAMAN MELAWATI E",
+    "lat": 3.225955,
+    "lng": 101.744082
+  },
+  {
+    "id": "1002285",
+    "name": "AJ361 KOMERSIAL TAMAN MELAWATI E",
+    "lat": 3.222248,
+    "lng": 101.741187
+  },
+  {
+    "id": "1003835",
+    "name": "AJ363 KG KLANG GATE",
+    "lat": 3.219578,
+    "lng": 101.739467
+  },
+  {
+    "id": "1003099",
+    "name": "AJ366 ISKL MELAWATI (OPP)",
+    "lat": 3.219346,
+    "lng": 101.742543
+  },
+  {
+    "id": "1000498",
+    "name": "AJ367 MM RESIDENCY",
+    "lat": 3.215858,
+    "lng": 101.745914
+  },
+  {
+    "id": "1006122",
+    "name": "AJ368 KOMERSIAL TAMAN MELAWATI",
+    "lat": 3.212178,
+    "lng": 101.750447
+  },
+  {
+    "id": "1000543",
+    "name": "AJ369 SERINI MELAWATI",
+    "lat": 3.212327,
+    "lng": 101.748373
+  },
+  {
+    "id": "1000497",
+    "name": "AJ370 KK CLUB BERHAD",
+    "lat": 3.215675,
+    "lng": 101.745821
+  },
+  {
+    "id": "1003098",
+    "name": "AJ371 KL INTERNATIONAL SCHOOL (TIMUR)",
+    "lat": 3.220262,
+    "lng": 101.741434
+  },
+  {
+    "id": "1002734",
+    "name": "AJ372 KOMERSIAL TAMAN MELAWATI E",
+    "lat": 3.222237,
+    "lng": 101.740747
+  },
+  {
+    "id": "1003069",
+    "name": "AJ373 TAMAN MELAWATI I",
+    "lat": 3.225782,
+    "lng": 101.743698
+  },
+  {
+    "id": "1000664",
+    "name": "AJ374 TAMAN MELAWATI A (UTARA)",
+    "lat": 3.218451,
+    "lng": 101.748741
+  },
+  {
+    "id": "1003073",
+    "name": "AJ377 SK TAMAN MELAWATI 2",
+    "lat": 3.2121756436093,
+    "lng": 101.75218881391
+  },
+  {
+    "id": "1003885",
+    "name": "AJ378 TELEKOM MELAWATI",
+    "lat": 3.210046,
+    "lng": 101.753108
+  },
+  {
+    "id": "1000182",
+    "name": "AJ380 TASKA PASTI ILMI",
+    "lat": 3.203687,
+    "lng": 101.751966
+  },
+  {
+    "id": "1001989",
+    "name": "AJ383 MEDAN SELERA AU5 (OPP)",
+    "lat": 3.201217,
+    "lng": 101.756264
+  },
+  {
+    "id": "1003383",
+    "name": "AJ384 SMK LEMBAH KERAMAT",
+    "lat": 3.1986372485529,
+    "lng": 101.75951060238
+  },
+  {
+    "id": "1003396",
+    "name": "AJ385 SMK SERI KERAMAT",
+    "lat": 3.197506,
+    "lng": 101.759586
+  },
+  {
+    "id": "1000678",
+    "name": "AJ386 FLAT AL-RIDHUAN",
+    "lat": 3.1955256897099,
+    "lng": 101.76477877917
+  },
+  {
+    "id": "1000677",
+    "name": "AJ400 FLAT AL-RIDHUAN (OPP)",
+    "lat": 3.1952724313484,
+    "lng": 101.76454264816
+  },
+  {
+    "id": "1007533",
+    "name": "AJ457 BUKIT MELAWATI (TIMUR)",
+    "lat": 3.221104,
+    "lng": 101.748335
+  },
+  {
+    "id": "1003472",
+    "name": "AJ458 SMK TAMAN MELAWATI",
+    "lat": 3.214588,
+    "lng": 101.75088
+  },
+  {
+    "id": "1000430",
+    "name": "AJ473 TAMAN MELAWATI B",
+    "lat": 3.2107843167382,
+    "lng": 101.75265211885
+  },
+  {
+    "id": "1001368",
+    "name": "AJ489 MELAWATI MALL",
+    "lat": 3.208921,
+    "lng": 101.748699
+  },
+  {
+    "id": "1000868",
+    "name": "AJ490 KOMERSIAL TAMAN PERMATA/MELAWATI MALL",
+    "lat": 3.208423,
+    "lng": 101.749562
+  },
+  {
+    "id": "1004287",
+    "name": "AJ491 ZOO NEGARA",
+    "lat": 3.206681,
+    "lng": 101.756612
+  },
+  {
+    "id": "1004288",
+    "name": "AJ492 KOMERSIAL MELAWATI/ZOO NEGARA",
+    "lat": 3.205882,
+    "lng": 101.756909
+  },
+  {
+    "id": "1003184",
+    "name": "AJ493 SAUDI SCHOOL (OPP)",
+    "lat": 3.202877,
+    "lng": 101.759261
+  },
+  {
+    "id": "1003139",
+    "name": "AJ494 SAUDI SCHOOL",
+    "lat": 3.202718,
+    "lng": 101.759804
+  },
+  {
+    "id": "1001294",
+    "name": "AJ495 SK HULU KELANG (OPP)",
+    "lat": 3.2009806766193,
+    "lng": 101.76111959249
+  },
+  {
+    "id": "1003640",
+    "name": "AJ496 SK HULU KELANG",
+    "lat": 3.2000511262707,
+    "lng": 101.76123146744
+  },
+  {
+    "id": "1001882",
+    "name": "AJ508 MASJID AR-RIDHUAN",
+    "lat": 3.1962070608269,
+    "lng": 101.7627837401
+  },
+  {
+    "id": "1001343",
+    "name": "AJ509 FLAT TAMAN AL-RIDHUAN",
+    "lat": 3.1961349345231,
+    "lng": 101.76342348121
+  },
+  {
+    "id": "1000995",
+    "name": "AJ9 FLAT UTM (OPP)",
+    "lat": 3.1850311328965,
+    "lng": 101.75916097828
+  },
+  {
+    "id": "1006742",
+    "name": "APARTMENT PANGSA MURNI (OPP)",
+    "lat": 3.199433,
+    "lng": 101.751926
+  },
+  {
+    "id": "1006109",
+    "name": "BENGKEL GOODYEAR",
+    "lat": 3.195642,
+    "lng": 101.762172
+  },
+  {
+    "id": "1006112",
+    "name": "BENGKEL GOODYEAR (OPP)",
+    "lat": 3.19573,
+    "lng": 101.76217
+  },
+  {
+    "id": "1003413",
+    "name": "KL1279 SMK WANGSA MELAWATI",
+    "lat": 3.215255,
+    "lng": 101.739444
+  },
+  {
+    "id": "1001433",
+    "name": "KL1325 WANGSA MELAWATI",
+    "lat": 3.212788,
+    "lng": 101.743085
+  },
+  {
+    "id": "1000772",
+    "name": "KL1495 PERUMAHAN AWAM SRI LANGKAWI (OPP)",
+    "lat": 3.219279,
+    "lng": 101.720216
+  },
+  {
+    "id": "1007538",
+    "name": "KL1519 AEON BIG DANAU KOTA",
+    "lat": 3.204432,
+    "lng": 101.715764
+  },
+  {
+    "id": "1007539",
+    "name": "KL1520 PV15 PLATINUM",
+    "lat": 3.202479,
+    "lng": 101.716971
+  },
+  {
+    "id": "1001321",
+    "name": "KL153 FLAT TAMAN MELATI A9",
+    "lat": 3.226889,
+    "lng": 101.725241
+  },
+  {
+    "id": "1003849",
+    "name": "KL1598 COLUMBIA HOSPITAL",
+    "lat": 3.200977,
+    "lng": 101.718495
+  },
+  {
+    "id": "1003687",
+    "name": "KL1600 TAMAN MASTIKA",
+    "lat": 3.2197236941228,
+    "lng": 101.72341600977
+  },
+  {
+    "id": "1000786",
+    "name": "KL1601 APT SRI TIOMAN",
+    "lat": 3.221334,
+    "lng": 101.720317
+  },
+  {
+    "id": "1002462",
+    "name": "KL1616 PETRONAS WANGSA MELAWATI",
+    "lat": 3.2099882301966,
+    "lng": 101.74359739819
+  },
+  {
+    "id": "1006132",
+    "name": "KL1617 DATARAN WANGSA MAJU",
+    "lat": 3.207986,
+    "lng": 101.742255
+  },
+  {
+    "id": "1006106",
+    "name": "KL1619 FLAT WANGSA MAJU (OPP)",
+    "lat": 3.203335,
+    "lng": 101.740573
+  },
+  {
+    "id": "1003846",
+    "name": "KL162 UTAR MAIN GATE",
+    "lat": 3.2152638066092,
+    "lng": 101.7292470894
+  },
+  {
+    "id": "1000679",
+    "name": "KL1620 SK WANGSA JAYA (OPP)",
+    "lat": 3.205318,
+    "lng": 101.739684
+  },
+  {
+    "id": "1003851",
+    "name": "KL1626 RAMPAI BUSINESS PARK",
+    "lat": 3.196866,
+    "lng": 101.727655
+  },
+  {
+    "id": "1003847",
+    "name": "KL163 UTAR MAIN GATE (OPP)",
+    "lat": 3.214896,
+    "lng": 101.728557
+  },
+  {
+    "id": "1004182",
+    "name": "KL1631 KG PUAH",
+    "lat": 3.196675,
+    "lng": 101.704633
+  },
+  {
+    "id": "1001606",
+    "name": "KL167 TAR COLLEGE (OPP)",
+    "lat": 3.214502,
+    "lng": 101.732568
+  },
+  {
+    "id": "1003958",
+    "name": "KL168 TAMAN BUNGA RAYA (TIMUR)",
+    "lat": 3.211289,
+    "lng": 101.729858
+  },
+  {
+    "id": "1003848",
+    "name": "KL169 TAR VILLA",
+    "lat": 3.2074455955313,
+    "lng": 101.72952884294
+  },
+  {
+    "id": "1001834",
+    "name": "KL170 LRT WANGSA MAJU",
+    "lat": 3.205606,
+    "lng": 101.731913
+  },
+  {
+    "id": "1000551",
+    "name": "KL171 PERUMAHAN DESA SETAPAK",
+    "lat": 3.2044208918792,
+    "lng": 101.73338677173
+  },
+  {
+    "id": "1006268",
+    "name": "KL172 FLAT BLOK G9",
+    "lat": 3.209006,
+    "lng": 101.732225
+  },
+  {
+    "id": "1002266",
+    "name": "KL173 PUSAT PENJAJA SEKSYEN 2",
+    "lat": 3.211222,
+    "lng": 101.733151
+  },
+  {
+    "id": "1000349",
+    "name": "KL174 BLOK E10 (OPP)",
+    "lat": 3.2118968009637,
+    "lng": 101.73527509179
+  },
+  {
+    "id": "1000345",
+    "name": "KL175 BLOK C14",
+    "lat": 3.210641,
+    "lng": 101.737187
+  },
+  {
+    "id": "1000344",
+    "name": "KL176 HOSPITAL TENTERA TUANKU MIZAN",
+    "lat": 3.2091975809309,
+    "lng": 101.7380061917
+  },
+  {
+    "id": "1000341",
+    "name": "KL177 BLOK A5",
+    "lat": 3.2070661975135,
+    "lng": 101.73854492429
+  },
+  {
+    "id": "1000330",
+    "name": "KL178 BLOK 5",
+    "lat": 3.2057653046191,
+    "lng": 101.73737386896
+  },
+  {
+    "id": "1002463",
+    "name": "KL184 KOMERSIAL WANGSA MELAWATI",
+    "lat": 3.2098910357979,
+    "lng": 101.74393005706
+  },
+  {
+    "id": "1003775",
+    "name": "KL185 DATARAN WANGSA MAJU (OPP)",
+    "lat": 3.2077061450607,
+    "lng": 101.74234003905
+  },
+  {
+    "id": "1003567",
+    "name": "KL187 TAMAN CEMERLANG",
+    "lat": 3.2261977684552,
+    "lng": 101.7228477109
+  },
+  {
+    "id": "1003152",
+    "name": "KL189 SK WANGSA JAYA",
+    "lat": 3.205345,
+    "lng": 101.739778
+  },
+  {
+    "id": "1003748",
+    "name": "KL190 FLAT SEKSYEN 4 BLOK A4",
+    "lat": 3.2034258435614,
+    "lng": 101.74068300114
+  },
+  {
+    "id": "1003877",
+    "name": "KL191 FLAT SEKSYEN 4 BLOK C9",
+    "lat": 3.2015867858418,
+    "lng": 101.74208037185
+  },
+  {
+    "id": "1001835",
+    "name": "KL192 LRT WANGSA MAJU",
+    "lat": 3.204959,
+    "lng": 101.732321
+  },
+  {
+    "id": "1000750",
+    "name": "KL193 TAR VILLA",
+    "lat": 3.2069624635304,
+    "lng": 101.72975527444
+  },
+  {
+    "id": "1001831",
+    "name": "KL195 LRT TAMAN MELATI",
+    "lat": 3.2194566653583,
+    "lng": 101.72152529554
+  },
+  {
+    "id": "1003217",
+    "name": "KL196 TAMAN PERWIRA 1",
+    "lat": 3.225053,
+    "lng": 101.721701
+  },
+  {
+    "id": "1001322",
+    "name": "KL198 FLAT TAMAN MELATI E6",
+    "lat": 3.227109,
+    "lng": 101.725318
+  },
+  {
+    "id": "1002951",
+    "name": "KL200 PERUMAHAN JLN TAMAN MELATI 6",
+    "lat": 3.223533,
+    "lng": 101.724053
+  },
+  {
+    "id": "1001914",
+    "name": "KL2070 SRA SALAHUDIN AL-AYUBI (OPP)",
+    "lat": 3.223567,
+    "lng": 101.720227
+  },
+  {
+    "id": "1000795",
+    "name": "KL2071 FLAT TAMAN MELATI BLOK D",
+    "lat": 3.2252130113178,
+    "lng": 101.72570519608
+  },
+  {
+    "id": "1002839",
+    "name": "KL2072 TAMAN AIR PANAS (BARAT)",
+    "lat": 3.191752,
+    "lng": 101.710682
+  },
+  {
+    "id": "1003773",
+    "name": "KL2073 MEDAN SELERA AIR PANAS",
+    "lat": 3.191053,
+    "lng": 101.712693
+  },
+  {
+    "id": "1006096",
+    "name": "KL2074 SK/SMK AIR PANAS",
+    "lat": 3.189339,
+    "lng": 101.715134
+  },
+  {
+    "id": "1001773",
+    "name": "KL2075 KG BARU AIR PANAS",
+    "lat": 3.188861,
+    "lng": 101.717082
+  },
+  {
+    "id": "1002367",
+    "name": "KL2077 PASAR AIR PANAS",
+    "lat": 3.189066,
+    "lng": 101.719201
+  },
+  {
+    "id": "1000759",
+    "name": "KL2078 PPR SERI SEMARAK",
+    "lat": 3.188785,
+    "lng": 101.721349
+  },
+  {
+    "id": "1000760",
+    "name": "KL2080 PPR SUNGAI BONUS",
+    "lat": 3.1880822384405,
+    "lng": 101.72141951436
+  },
+  {
+    "id": "1002366",
+    "name": "KL2081 PASAR AIR PANAS (OPP)",
+    "lat": 3.188891,
+    "lng": 101.719586
+  },
+  {
+    "id": "1003101",
+    "name": "KL2083 SK/SMK AIR PANAS (OPP)",
+    "lat": 3.189187,
+    "lng": 101.715207
+  },
+  {
+    "id": "1006125",
+    "name": "KL2084 TAMAN AIR PANAS (BARAT)",
+    "lat": 3.191737,
+    "lng": 101.710246
+  },
+  {
+    "id": "1001006",
+    "name": "KL2088 ITBM WANGSA MAJU (TIMUR)",
+    "lat": 3.189761,
+    "lng": 101.735855
+  },
+  {
+    "id": "1000751",
+    "name": "KL2089 SRI LEDANG SEKSYEN 10",
+    "lat": 3.188151,
+    "lng": 101.736384
+  },
+  {
+    "id": "1003858",
+    "name": "KL2092 MEDAN SELERA D'REJANG",
+    "lat": 3.192232,
+    "lng": 101.727618
+  },
+  {
+    "id": "1006115",
+    "name": "KL2100 SURAU TMN BUNGA RAYA (OPP)",
+    "lat": 3.213076,
+    "lng": 101.729456
+  },
+  {
+    "id": "1008325",
+    "name": "KL2101 SURAU TAMAN BUNGA RAYA",
+    "lat": 3.213066,
+    "lng": 101.729618
+  },
+  {
+    "id": "1000552",
+    "name": "KL2104 SK WANGSA JAYA (OPP)",
+    "lat": 3.205967,
+    "lng": 101.739273
+  },
+  {
+    "id": "1000450",
+    "name": "KL2106 AEON BIG WANGSA MAJU",
+    "lat": 3.1953502937695,
+    "lng": 101.7421385335
+  },
+  {
+    "id": "1001428",
+    "name": "KL2119 KG PADANG BALANG",
+    "lat": 3.204943,
+    "lng": 101.700569
+  },
+  {
+    "id": "1001057",
+    "name": "KL2250 BSN GENTING KLANG",
+    "lat": 3.195907,
+    "lng": 101.713108
+  },
+  {
+    "id": "1001330",
+    "name": "KL673 GUAN YING TING",
+    "lat": 3.188411,
+    "lng": 101.704123
+  },
+  {
+    "id": "1000507",
+    "name": "KL674 COURTS MEGASTORE SETAPAK",
+    "lat": 3.190798,
+    "lng": 101.707093
+  },
+  {
+    "id": "1003187",
+    "name": "KL675 TAMAN P.RAMLEE",
+    "lat": 3.1919098657668,
+    "lng": 101.70841657374
+  },
+  {
+    "id": "1001417",
+    "name": "KL676 KFC GENTING KLANG",
+    "lat": 3.195394,
+    "lng": 101.712216
+  },
+  {
+    "id": "1002233",
+    "name": "KL677 SRI PELANGI CONDOMINIUM (SELATAN)",
+    "lat": 3.196398,
+    "lng": 101.713166
+  },
+  {
+    "id": "1001335",
+    "name": "KL678 SRI PELANGI CONDOMINIUM",
+    "lat": 3.197278,
+    "lng": 101.714029
+  },
+  {
+    "id": "1000285",
+    "name": "KL679 PV128 SETAPAK",
+    "lat": 3.199125,
+    "lng": 101.716094
+  },
+  {
+    "id": "1007521",
+    "name": "KL680 SETAPAK SENTRAL (SELATAN)",
+    "lat": 3.202388,
+    "lng": 101.720442
+  },
+  {
+    "id": "1001199",
+    "name": "KL681 STARPARC POINT",
+    "lat": 3.2043434187729,
+    "lng": 101.72286788476
+  },
+  {
+    "id": "1001400",
+    "name": "KL682 KEM WARDIEBURN",
+    "lat": 3.2060699282867,
+    "lng": 101.72534810808
+  },
+  {
+    "id": "1000423",
+    "name": "KL683 SETAPAK VOCATIONAL COLLEGE",
+    "lat": 3.2072988361143,
+    "lng": 101.72683128926
+  },
+  {
+    "id": "1002684",
+    "name": "KL684 SMK PENDIDIKAN KHAS",
+    "lat": 3.2057756002926,
+    "lng": 101.7254901712
+  },
+  {
+    "id": "1000983",
+    "name": "KL685 SETAPAK SENTRAL (OPP)",
+    "lat": 3.202591,
+    "lng": 101.721147
+  },
+  {
+    "id": "1002470",
+    "name": "KL686 CIMB GENTING KLANG",
+    "lat": 3.200405,
+    "lng": 101.718379
+  },
+  {
+    "id": "1000286",
+    "name": "KL687 BHP GENTING KLANG",
+    "lat": 3.198915,
+    "lng": 101.716388
+  },
+  {
+    "id": "1002551",
+    "name": "KL688 SRI PELANGI CONDOMINIUM (OPP)",
+    "lat": 3.197154,
+    "lng": 101.714344
+  },
+  {
+    "id": "1001323",
+    "name": "KL689 TAMAN GENTING SETAPAK",
+    "lat": 3.192969,
+    "lng": 101.710065
+  },
+  {
+    "id": "1003186",
+    "name": "KL690 COURTS MEGASTORE SETAPAK (OPP)",
+    "lat": 3.1912368032815,
+    "lng": 101.70804716495
+  },
+  {
+    "id": "1001281",
+    "name": "KL691 GUAN YING TING (OPP)",
+    "lat": 3.187681,
+    "lng": 101.703603
+  },
+  {
+    "id": "1001772",
+    "name": "KL706 KG BARU AIR PANAS",
+    "lat": 3.188806,
+    "lng": 101.716806
+  },
+  {
+    "id": "1003733",
+    "name": "KL707 APT RESOURCE SPRINGS",
+    "lat": 3.189817,
+    "lng": 101.713891
+  },
+  {
+    "id": "1003772",
+    "name": "KL708 CATHOLIC CHURCH",
+    "lat": 3.190929,
+    "lng": 101.712656
+  },
+  {
+    "id": "1003100",
+    "name": "KL709 SURAU ALJAMIYYIAH (OPP)",
+    "lat": 3.189987,
+    "lng": 101.713891
+  },
+  {
+    "id": "1002273",
+    "name": "KL713 TAMAN SETAPAK JAYA (UTARA)",
+    "lat": 3.192257,
+    "lng": 101.727729
+  },
+  {
+    "id": "1004237",
+    "name": "KL714 SMK TAMAN SRI RAMPAI",
+    "lat": 3.191344,
+    "lng": 101.732723
+  },
+  {
+    "id": "1002971",
+    "name": "KL716 PPR DESA REJANG",
+    "lat": 3.191421,
+    "lng": 101.729707
+  },
+  {
+    "id": "1003617",
+    "name": "KL723 SURAU DARUL HUDA",
+    "lat": 3.1869766768342,
+    "lng": 101.73586989756
+  },
+  {
+    "id": "1007524",
+    "name": "KL725 RAMPAI COURT (SELATAN)",
+    "lat": 3.192312,
+    "lng": 101.734184
+  },
+  {
+    "id": "1003859",
+    "name": "KL726 TAMAN MEGAN SETAPAK",
+    "lat": 3.194451,
+    "lng": 101.730545
+  },
+  {
+    "id": "1001121",
+    "name": "KL727 TASIK SRI RAMPAI",
+    "lat": 3.1956536168228,
+    "lng": 101.7289537066
+  },
+  {
+    "id": "1003112",
+    "name": "KL728 SRI UTAMA SCHOOLS",
+    "lat": 3.199081,
+    "lng": 101.725087
+  },
+  {
+    "id": "1003177",
+    "name": "KL729 SRI UTAMA SCHOOLS",
+    "lat": 3.199107,
+    "lng": 101.724056
+  },
+  {
+    "id": "1002630",
+    "name": "KL730 SETAPAK INDUSTRIAL AREA",
+    "lat": 3.198041,
+    "lng": 101.722664
+  },
+  {
+    "id": "1001546",
+    "name": "KL731 MEDAN MAKMUR SETAPAK",
+    "lat": 3.197398,
+    "lng": 101.719467
+  },
+  {
+    "id": "1007525",
+    "name": "KL732 MEDAN SELERA SETAPAK",
+    "lat": 3.198548,
+    "lng": 101.718396
+  },
+  {
+    "id": "1007522",
+    "name": "KL733 MEDAN SELERA SETAPAK",
+    "lat": 3.19905,
+    "lng": 101.718223
+  },
+  {
+    "id": "1001544",
+    "name": "KL734 MEDAN MAKMUR SETAPAK",
+    "lat": 3.197475,
+    "lng": 101.719786
+  },
+  {
+    "id": "1003183",
+    "name": "KL735 SETAPAK INDUSTRIAL AREA",
+    "lat": 3.198061,
+    "lng": 101.722498
+  },
+  {
+    "id": "1003178",
+    "name": "KL736 SRI UTAMA SCHOOLS (OPP)",
+    "lat": 3.199442,
+    "lng": 101.724312
+  },
+  {
+    "id": "1000782",
+    "name": "KL738 SRI RAMPAI PARK",
+    "lat": 3.196227,
+    "lng": 101.728528
+  },
+  {
+    "id": "1001827",
+    "name": "KL746 LRT SRI RAMPAI",
+    "lat": 3.1988359275043,
+    "lng": 101.73752617997
+  },
+  {
+    "id": "1000986",
+    "name": "KL747 WANGSA WALK (TIMUR)",
+    "lat": 3.199022,
+    "lng": 101.743877
+  },
+  {
+    "id": "1003394",
+    "name": "KL748 SMK SEKSYEN 5 WANGSA MAJU (OPP)",
+    "lat": 3.198281,
+    "lng": 101.745938
+  },
+  {
+    "id": "1006136",
+    "name": "KL749 SMK SEKSYEN 5 WANGSA MAJU",
+    "lat": 3.198094,
+    "lng": 101.746158
+  },
+  {
+    "id": "1000459",
+    "name": "KL819 AEON BIG WANGSA MAJU",
+    "lat": 3.196801,
+    "lng": 101.742384
+  },
+  {
+    "id": "1003603",
+    "name": "KL820 WANGSA 118",
+    "lat": 3.195604,
+    "lng": 101.741666
+  },
+  {
+    "id": "1000458",
+    "name": "KL821 KOMERSIAL WANGSA DELIMA",
+    "lat": 3.197132,
+    "lng": 101.742443
+  },
+  {
+    "id": "1003206",
+    "name": "KL824 SHELL WANGSA MAJU (OPP)",
+    "lat": 3.196349955598,
+    "lng": 101.74497117936
+  },
+  {
+    "id": "1000833",
+    "name": "KL826 RAMPAI BUSINESS PARK",
+    "lat": 3.1963632302061,
+    "lng": 101.7279387039
+  },
+  {
+    "id": "1006743",
+    "name": "KL837 TAMAN WANGSA JAYA",
+    "lat": 3.197776,
+    "lng": 101.755404
+  },
+  {
+    "id": "1002006",
+    "name": "KL838 MENARA JENTAYU (OPP)",
+    "lat": 3.189648,
+    "lng": 101.757485
+  },
+  {
+    "id": "1002005",
+    "name": "KL841 MENARA JENTAYU",
+    "lat": 3.1894930542881,
+    "lng": 101.75755925931
+  },
+  {
+    "id": "1001362",
+    "name": "KL894 DIAMOND SQUARE (OPP)",
+    "lat": 3.194427,
+    "lng": 101.705273
+  },
+  {
+    "id": "1003254",
+    "name": "KL895 KG PUAH",
+    "lat": 3.1970065790856,
+    "lng": 101.70428098822
+  },
+  {
+    "id": "1007549",
+    "name": "KL896 SMJK CHONG HWA (OPP)",
+    "lat": 3.19866,
+    "lng": 101.703768
+  },
+  {
+    "id": "1001943",
+    "name": "KL897 MASJID SAAD ABI WAQQAS",
+    "lat": 3.2016010338946,
+    "lng": 101.70281401041
+  },
+  {
+    "id": "1001324",
+    "name": "KL898 KL TRADERS SQUARE (OPP)",
+    "lat": 3.2033668937468,
+    "lng": 101.70222301152
+  },
+  {
+    "id": "1003511",
+    "name": "KL899 BATU 4 GOMBAK",
+    "lat": 3.2057185727971,
+    "lng": 101.70167958187
+  },
+  {
+    "id": "1002260",
+    "name": "KL900 RESIDENSI INSPIRIA",
+    "lat": 3.2087441442628,
+    "lng": 101.70369360198
+  },
+  {
+    "id": "1001898",
+    "name": "KL901 MASJID ZAID HARITHAH",
+    "lat": 3.211145,
+    "lng": 101.706347
+  },
+  {
+    "id": "1000396",
+    "name": "KL903 BATU 5 GOMBAK",
+    "lat": 3.213529,
+    "lng": 101.711619
+  },
+  {
+    "id": "1002599",
+    "name": "KL905 PEJABAT POS GOMBAK",
+    "lat": 3.2124132258933,
+    "lng": 101.70913626109
+  },
+  {
+    "id": "1003601",
+    "name": "KL906 SRA ZAID HARITHAH",
+    "lat": 3.2109474795732,
+    "lng": 101.70654716807
+  },
+  {
+    "id": "1002261",
+    "name": "KL907 RESIDENSI INSPIRIA (OPP)",
+    "lat": 3.2091960791286,
+    "lng": 101.70465763924
+  },
+  {
+    "id": "1003575",
+    "name": "KL908 JU XIAN MIOW",
+    "lat": 3.207334,
+    "lng": 101.702901
+  },
+  {
+    "id": "1003512",
+    "name": "KL909 BATU 4 GOMBAK",
+    "lat": 3.2060788258643,
+    "lng": 101.70212970354
+  },
+  {
+    "id": "1001530",
+    "name": "KL910 KL TRADERS SQUARE",
+    "lat": 3.203286,
+    "lng": 101.702583
+  },
+  {
+    "id": "1001592",
+    "name": "KL911 MASJID ABI WAQQAS (OPP)",
+    "lat": 3.201863,
+    "lng": 101.703035
+  },
+  {
+    "id": "1003623",
+    "name": "KL912 SMJK CHONG HWA",
+    "lat": 3.198543,
+    "lng": 101.704126
+  },
+  {
+    "id": "1000589",
+    "name": "KL913 DIAMOND SQUARE",
+    "lat": 3.194449527539,
+    "lng": 101.70554489156
+  },
+  {
+    "id": "1001648",
+    "name": "KL932 APT MELATI IMPIAN",
+    "lat": 3.217985,
+    "lng": 101.717159
+  },
+  {
+    "id": "1000768",
+    "name": "KL933 M3 MALL",
+    "lat": 3.217839,
+    "lng": 101.719101
+  },
+  {
+    "id": "1003746",
+    "name": "KL934 SURAU NURUL MUSTAQIM",
+    "lat": 3.218971,
+    "lng": 101.719572
+  },
+  {
+    "id": "1002938",
+    "name": "KL939 KG LEMBAH MELEWAR (TIMUR)",
+    "lat": 3.218263,
+    "lng": 101.700709
+  },
+  {
+    "id": "1006118",
+    "name": "KL940 SETAPAK CENTRAL",
+    "lat": 3.204846,
+    "lng": 101.720942
+  },
+  {
+    "id": "1007537",
+    "name": "KL942 PV12 RESIDENCE",
+    "lat": 3.206814,
+    "lng": 101.717428
+  },
+  {
+    "id": "1008387",
+    "name": "KL970 DANAU KOTA APARTMENT (OPP)",
+    "lat": 3.208683,
+    "lng": 101.719969
+  },
+  {
+    "id": "1008388",
+    "name": "KL971 DANAU KOTA APARTMENT",
+    "lat": 3.208892,
+    "lng": 101.719771
+  },
+  {
+    "id": "1008382",
+    "name": "KL972 INDAH APARTMENT (OPP)",
+    "lat": 3.212288,
+    "lng": 101.720757
+  },
+  {
+    "id": "1008380",
+    "name": "KL973 VISTA WIRAJAYA",
+    "lat": 3.215423,
+    "lng": 101.722522
+  },
+  {
+    "id": "1002558",
+    "name": "KL980 SURAU AL-AMIN",
+    "lat": 3.214176,
+    "lng": 101.721755
+  },
+  {
+    "id": "1008381",
+    "name": "KL981 INDAH APARTMENT",
+    "lat": 3.211786,
+    "lng": 101.720964
+  },
+  {
+    "id": "1003113",
+    "name": "KOMERSIAL SETAPAK",
+    "lat": 3.199142,
+    "lng": 101.725334
+  },
+  {
+    "id": "1006121",
+    "name": "KOMERSIAL TAMAN MELAWATI (OPP)",
+    "lat": 3.212368,
+    "lng": 101.750343
+  },
+  {
+    "id": "1006739",
+    "name": "KOMPLEKS SUKAN SETIAWANGA",
+    "lat": 3.19961,
+    "lng": 101.750691
+  },
+  {
+    "id": "1006746",
+    "name": "LRT SRI RAMPAI (OPP)",
+    "lat": 3.198298,
+    "lng": 101.739574
+  },
+  {
+    "id": "1003850",
+    "name": "MASJID ABU UBAIDAH",
+    "lat": 3.194386,
+    "lng": 101.728885
+  },
+  {
+    "id": "1008285",
+    "name": "MASJID ABU UBAIDAH (OPP)",
+    "lat": 3.194319,
+    "lng": 101.728688
+  },
+  {
+    "id": "1000721",
+    "name": "PERUMAHAN AWAM SRI LANGKAWI",
+    "lat": 3.219765,
+    "lng": 101.720774
+  },
+  {
+    "id": "1006751",
+    "name": "RESIDEN SETIAWANGSA",
+    "lat": 3.191819,
+    "lng": 101.757235
+  },
+  {
+    "id": "1006752",
+    "name": "RESIDEN SETIAWANGSA (OPP)",
+    "lat": 3.191817,
+    "lng": 101.757502
+  },
+  {
+    "id": "1007540",
+    "name": "SEASONS GARDEN RESIDENCE",
+    "lat": 3.187656,
+    "lng": 101.734898
+  },
+  {
+    "id": "1007534",
+    "name": "SJK TAMIL TAMAN MELAWATI",
+    "lat": 3.216683,
+    "lng": 101.749693
+  },
+  {
+    "id": "1003636",
+    "name": "SL101 SK 1 & 2 GOMBAK",
+    "lat": 3.2169926405988,
+    "lng": 101.71288229656
+  },
+  {
+    "id": "1001899",
+    "name": "SL102 MASJID AS SYAKIRIN",
+    "lat": 3.2186428972993,
+    "lng": 101.71282212336
+  },
+  {
+    "id": "1002973",
+    "name": "SL103 KG TENGAH GOMBAK",
+    "lat": 3.227421,
+    "lng": 101.713756
+  },
+  {
+    "id": "1000559",
+    "name": "SL104 TAMAN BUKIT LELA",
+    "lat": 3.2289162687554,
+    "lng": 101.71345175665
+  },
+  {
+    "id": "1001948",
+    "name": "SL105 DEWAN DATIN ZALEHA",
+    "lat": 3.230144255576,
+    "lng": 101.71263315274
+  },
+  {
+    "id": "1000557",
+    "name": "SL109 DEWAN DATIN ZALEHA (OPP)",
+    "lat": 3.2310483761213,
+    "lng": 101.71241813555
+  },
+  {
+    "id": "1003975",
+    "name": "SL110 PANGSAPURI SRI HARMONIS",
+    "lat": 3.227791,
+    "lng": 101.713998
+  },
+  {
+    "id": "1004218",
+    "name": "SL111 KG TGH GOMBAK (SELATAN)",
+    "lat": 3.2248201242582,
+    "lng": 101.71436258796
+  },
+  {
+    "id": "1001548",
+    "name": "SL112 MASJID BATU 6 (OPP)",
+    "lat": 3.2225745425217,
+    "lng": 101.71386158276
+  },
+  {
+    "id": "1001949",
+    "name": "SL172 AYUMAN SUITES",
+    "lat": 3.234067467189,
+    "lng": 101.71410370288
+  },
+  {
+    "id": "1003449",
+    "name": "SL173 GOMBAK SETIA",
+    "lat": 3.2200755856895,
+    "lng": 101.71301049725
+  },
+  {
+    "id": "1000195",
+    "name": "SL174 BALAI POLIS GOMBAK",
+    "lat": 3.218599,
+    "lng": 101.713073
+  },
+  {
+    "id": "1002518",
+    "name": "SL175 JABATAN VETERINAR",
+    "lat": 3.2169911607982,
+    "lng": 101.71313215002
+  },
+  {
+    "id": "1003346",
+    "name": "SL208 SK GOMBAK SETIA",
+    "lat": 3.2190878112199,
+    "lng": 101.71513260641
+  },
+  {
+    "id": "1003345",
+    "name": "SL210 SMK GOMBAK SETIA",
+    "lat": 3.219191,
+    "lng": 101.715016
+  },
+  {
+    "id": "1003973",
+    "name": "SL212 HAB BAS GREENWOOD (OPP)",
+    "lat": 3.234304,
+    "lng": 101.706215
+  },
+  {
+    "id": "1001052",
+    "name": "SL213 JEJANTAS SPG 3",
+    "lat": 3.233993,
+    "lng": 101.709501
+  },
+  {
+    "id": "1001051",
+    "name": "SL214 JEJANTAS SPG 3",
+    "lat": 3.233572,
+    "lng": 101.709758
+  },
+  {
+    "id": "1003974",
+    "name": "SL215 HAB BAS GREENWOOD",
+    "lat": 3.234012,
+    "lng": 101.706193
+  },
+  {
+    "id": "1002908",
+    "name": "SL216 PADANG TAMAN GREENWOOD",
+    "lat": 3.232418,
+    "lng": 101.703919
+  },
+  {
+    "id": "1003459",
+    "name": "SL218 SMK SERI GOMBAK (OPP)",
+    "lat": 3.230448,
+    "lng": 101.703496
+  },
+  {
+    "id": "1002943",
+    "name": "SL219 PERUMAHAN JLN BERJAYA 4",
+    "lat": 3.2289626367746,
+    "lng": 101.70285928536
+  },
+  {
+    "id": "1001520",
+    "name": "SL223 TAMAN GREENWOOD INDAH",
+    "lat": 3.2245015235141,
+    "lng": 101.70050644971
+  },
+  {
+    "id": "1002857",
+    "name": "SL224 TAMAN GOMBAK (SELATAN)",
+    "lat": 3.225944,
+    "lng": 101.701231
+  },
+  {
+    "id": "1002942",
+    "name": "SL226 DEWAN MPS GOMBAK",
+    "lat": 3.228312,
+    "lng": 101.702355
+  },
+  {
+    "id": "1002858",
+    "name": "SL227 DEWAN MPS GOMBAK (OPP)",
+    "lat": 3.227882,
+    "lng": 101.702275
+  },
+  {
+    "id": "1003458",
+    "name": "SL229 SMK SERI GOMBAK (TIMUR)",
+    "lat": 3.230689,
+    "lng": 101.703473
+  },
+  {
+    "id": "1002218",
+    "name": "SL230 PADANG TAMAN GREENWOOD",
+    "lat": 3.231905,
+    "lng": 101.703552
+  },
+  {
+    "id": "1007532",
+    "name": "SL231 PADANG TAMAN GREENWOOD",
+    "lat": 3.232677,
+    "lng": 101.703935
+  },
+  {
+    "id": "1000847",
+    "name": "SL232 TAMAN GREENWOOD (UTARA)",
+    "lat": 3.234478,
+    "lng": 101.704747
+  },
+  {
+    "id": "1000848",
+    "name": "SL233 GERAI MAKAN MPS",
+    "lat": 3.234336,
+    "lng": 101.704795
+  },
+  {
+    "id": "1008342",
+    "name": "SL234 HENTIAN GREENWOOD",
+    "lat": 3.234798,
+    "lng": 101.704505
+  },
+  {
+    "id": "1001351",
+    "name": "SL310 FLAT GOMBAK SETIA (OPP)",
+    "lat": 3.220264,
+    "lng": 101.718291
+  },
+  {
+    "id": "1001801",
+    "name": "SL311 LRT GOMBAK",
+    "lat": 3.231094,
+    "lng": 101.724291
+  },
+  {
+    "id": "1000558",
+    "name": "SL317 GOMBAK SETIA",
+    "lat": 3.2215571702028,
+    "lng": 101.71316818781
+  },
+  {
+    "id": "1004217",
+    "name": "SL318 GOMBAK SETIA",
+    "lat": 3.2248081385004,
+    "lng": 101.714120363
+  },
+  {
+    "id": "1003572",
+    "name": "SL467 SHELL TAMAN MELATI",
+    "lat": 3.2336689399571,
+    "lng": 101.72446424633
+  },
+  {
+    "id": "1000749",
+    "name": "SL469 MASJID AR-RAHIMAH",
+    "lat": 3.2321857376956,
+    "lng": 101.70057048219
+  },
+  {
+    "id": "1000748",
+    "name": "SL470 MASJID AR-RAHIMAH",
+    "lat": 3.2326230626657,
+    "lng": 101.70118587078
+  },
+  {
+    "id": "1007550",
+    "name": "SL490 KG TENGAH GOMBAK",
+    "lat": 3.229478,
+    "lng": 101.713428
+  },
+  {
+    "id": "1001521",
+    "name": "SL502 TAMAN GREENWOOD INDAH",
+    "lat": 3.224327,
+    "lng": 101.700559
+  },
+  {
+    "id": "1008379",
+    "name": "SL510 AYUMAN SUITES (OPP)",
+    "lat": 3.234313,
+    "lng": 101.713826
+  },
+  {
+    "id": "1006114",
+    "name": "TAMAN BUNGA RAYA/MALI'S CORNER",
+    "lat": 3.212388,
+    "lng": 101.729086
+  },
+  {
+    "id": "1005064",
+    "name": "TAMAN BUNGA RAYA/MALI'S CORNER (OPP)",
+    "lat": 3.212232,
+    "lng": 101.729165
+  },
+  {
+    "id": "1006744",
+    "name": "TAMAN WANGSA JAYA (OPP)",
+    "lat": 3.197847,
+    "lng": 101.754801
+  },
+  {
+    "id": "1002545",
+    "name": "UTAR PINTU 2",
+    "lat": 3.213774,
+    "lng": 101.727103
+  },
+  {
+    "id": "1006117",
+    "name": "UTAR PINTU 2 (OPP)",
+    "lat": 3.213626,
+    "lng": 101.727132
+  },
+  {
+    "id": "1003489",
+    "name": "UTAR PINTU 4",
+    "lat": 3.214897,
+    "lng": 101.730169
+  },
+  {
+    "id": "1006116",
+    "name": "UTAR PINTU 4 (OPP)",
+    "lat": 3.214716,
+    "lng": 101.730167
+  },
+  {
+    "id": "1004212",
+    "name": "WANGSA 9 RESIDENCY",
+    "lat": 3.198697,
+    "lng": 101.739854
+  },
+  {
+    "id": "1006745",
+    "name": "WANGSA WALK MALL",
+    "lat": 3.199117,
+    "lng": 101.741457
+  }
+]

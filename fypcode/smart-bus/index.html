@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Real-Time Public Transport Tracker</title>
+
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#111827" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Leaflet (Map) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">🚌</div>
+      <div>
+        <div class="brand-title">Smart Bus Tracker</div>
+        <div class="brand-sub">Real-time tracking + alternative route suggestion</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <button class="navbtn" data-view="home">Home</button>
+      <button class="navbtn" data-view="map">Live Map</button>
+      <button class="navbtn" data-view="routes">Routes</button>
+      <button class="navbtn" data-view="notifications">
+        Notifications <span id="notifBadge" class="badge hidden">0</span>
+      </button>
+      <button class="navbtn" data-view="admin">Admin</button>
+    </nav>
+
+    <div class="right">
+      <button id="installBtn" class="ghost hidden">Install</button>
+      <button id="enableNotifBtn" class="ghost">Enable Alerts</button>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- HOME -->
+    <section id="view-home" class="view active">
+      <div class="grid2">
+        <div class="card">
+          <h2>Welcome</h2>
+          <p class="muted">
+            Track buses live, get ETA and receive alternative routes when delays happen.
+          </p>
+
+          <div class="divider"></div>
+
+          <h3>Quick Route Search</h3>
+          <div class="form-row">
+            <label>From</label>
+            <input id="homeFrom" list="stopList" placeholder="Select a stop..." />
+          </div>
+          <div class="form-row">
+            <label>To</label>
+            <input id="homeTo" list="stopList" placeholder="Select a stop..." />
+          </div>
+          <button id="homeFindBtn" class="primary">Find Routes</button>
+
+          <div class="divider"></div>
+
+          <div class="quicklinks">
+            <button class="chip" data-goto="map">Open Live Map</button>
+            <button class="chip" data-goto="notifications">View Alerts</button>
+            <button class="chip" data-goto="admin">Admin Dashboard</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Login (Demo)</h2>
+          <p class="muted">Rider can use system without login. Admin features require login.</p>
+
+          <div class="form-row">
+            <label>Email</label>
+            <input id="loginEmail" placeholder="admin@demo.com" />
+          </div>
+          <div class="form-row">
+            <label>Password</label>
+            <input id="loginPassword" type="password" placeholder="admin123" />
+          </div>
+          <button id="loginBtn" class="primary">Login as Admin</button>
+          <button id="logoutBtn" class="ghost hidden">Logout</button>
+
+          <div class="divider"></div>
+
+          <div class="statusline">
+            <span class="dot" id="netDot"></span>
+            <span id="netText">Checking network...</span>
+          </div>
+          <div class="statusline">
+            <span class="dot blue"></span>
+            <span id="cacheText">Cache: not ready</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE MAP -->
+    <section id="view-map" class="view">
+      <div class="layout">
+        <aside class="sidebar">
+          <h2>Live Map</h2>
+          <p class="muted">Buses update every few seconds (simulated GPS).</p>
+
+          <div class="divider"></div>
+
+          <div class="form-row">
+            <label>Filter Route</label>
+            <select id="routeFilter">
+              <option value="ALL">All Routes</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label>Live Buses</label>
+            <div id="busList" class="list"></div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="mini">
+            <div class="mini-title">Selected Bus</div>
+            <div id="busInfo" class="mini-body muted">Click a bus marker to view details.</div>
+          </div>
+        </aside>
+
+        <div class="mapwrap">
+          <div id="map" class="map"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROUTES -->
+    <section id="view-routes" class="view">
+      <div class="grid2">
+        <div class="card">
+          <h2>Route Suggestion</h2>
+          <p class="muted">
+            Uses weighted graph + Dijkstra shortest path. If a route is delayed, system suggests alternatives.
+          </p>
+
+          <div class="divider"></div>
+
+          <div class="form-row">
+            <label>From</label>
+            <input id="fromStop" list="stopList" placeholder="Select a stop..." />
+          </div>
+          <div class="form-row">
+            <label>To</label>
+            <input id="toStop" list="stopList" placeholder="Select a stop..." />
+          </div>
+
+          <div class="form-row">
+            <label>Preference</label>
+            <select id="pref">
+              <option value="FASTEST">Fastest (time)</option>
+              <option value="FEWEST_TRANSFER">Fewest transfer (simple penalty)</option>
+            </select>
+          </div>
+
+          <button id="findBtn" class="primary">Find Routes</button>
+          <button id="swapBtn" class="ghost">Swap</button>
+        </div>
+
+        <div class="card">
+          <h2>Suggested Routes</h2>
+          <div id="routeResults" class="results muted">Enter From/To and click “Find Routes”.</div>
+        </div>
+      </div>
+      <datalist id="stopList"></datalist>
+
+    </section>
+
+    <!-- NOTIFICATIONS -->
+    <section id="view-notifications" class="view">
+      <div class="card">
+        <div class="row-between">
+          <h2>Notifications</h2>
+          <div class="row">
+            <button id="markAllReadBtn" class="ghost">Mark all as read</button>
+            <button id="clearNotifBtn" class="danger">Clear</button>
+          </div>
+        </div>
+        <p class="muted">Delay alerts / admin announcements will appear here.</p>
+
+        <div class="divider"></div>
+
+        <div id="notifList" class="notifList"></div>
+      </div>
+    </section>
+
+    <!-- ADMIN -->
+    <section id="view-admin" class="view">
+      <div class="grid2">
+        <div class="card">
+          <h2>Admin Login Required</h2>
+          <p class="muted">
+            Admin can update bus delays and broadcast notifications (demo mode).
+          </p>
+
+          <div class="divider"></div>
+
+          <div id="adminLocked" class="muted">
+            Please login as admin on Home page first.
+          </div>
+
+          <div id="adminPanel" class="hidden">
+            <h3>Send Notification</h3>
+            <div class="form-row">
+              <label>Title</label>
+              <input id="adminNotifTitle" placeholder="e.g., Route R1 delayed" />
+            </div>
+            <div class="form-row">
+              <label>Message</label>
+              <textarea id="adminNotifMsg" rows="3" placeholder="Write details..."></textarea>
+            </div>
+            <button id="sendNotifBtn" class="primary">Send</button>
+
+            <div class="divider"></div>
+
+            <h3>Set Delay (Simulate disruption)</h3>
+            <div class="form-row">
+              <label>Route</label>
+              <select id="delayRouteSelect"></select>
+            </div>
+            <div class="form-row">
+              <label>Delay Minutes</label>
+              <input id="delayMins" type="number" min="0" value="5" />
+            </div>
+            <div class="form-row">
+              <label>Reason</label>
+              <input id="delayReason" placeholder="Traffic jam / Accident / Road block..." />
+            </div>
+            <button id="applyDelayBtn" class="warning">Apply Delay</button>
+            <button id="clearDelayBtn" class="ghost">Clear Delay</button>
+
+            <div class="divider"></div>
+
+            <h3>Data Overview</h3>
+            <div id="adminData" class="muted"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>System Logs</h2>
+          <p class="muted">Debug messages for GPS updates / caching / routing.</p>
+          <div class="divider"></div>
+          <pre id="log" class="log"></pre>
+        </div>
+      </div>
+    </section>
+
+    <datalist id="stopList"></datalist>
+  </main>
+
+  <footer class="footer">
+    <span class="muted">Demo build (pure front-end). Data is simulated.</span>
+  </footer>
+
+  <!-- Leaflet JS -->
+<script src="https://cdn.jsdelivr.net/npm/protobufjs@7/dist/protobuf.min.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

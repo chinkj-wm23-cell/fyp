@@ -1,0 +1,9 @@
+{
+  "name": "Smart Bus Tracker (Demo)",
+  "short_name": "BusTracker",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#111827",
+  "icons": []
+}

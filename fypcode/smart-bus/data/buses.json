@@ -1,0 +1,5 @@
+[
+  { "id": "B101", "plate": "WXY 1023", "routeId": "R1", "speedKmh": 22 },
+  { "id": "B202", "plate": "VBC 5588", "routeId": "R3", "speedKmh": 18 },
+  { "id": "B303", "plate": "ABC 3301", "routeId": "R4", "speedKmh": 20 }
+]

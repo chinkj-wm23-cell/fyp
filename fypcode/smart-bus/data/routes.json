@@ -1,0 +1,17 @@
+{
+  "edges": [
+    { "from": "S1", "to": "S2", "minutes": 6, "routeId": "R1" },
+    { "from": "S2", "to": "S3", "minutes": 4, "routeId": "R1" },
+    { "from": "S3", "to": "S4", "minutes": 9, "routeId": "R2" },
+    { "from": "S3", "to": "S5", "minutes": 7, "routeId": "R3" },
+    { "from": "S5", "to": "S4", "minutes": 5, "routeId": "R3" },
+    { "from": "S3", "to": "S6", "minutes": 10, "routeId": "R4" },
+    { "from": "S6", "to": "S1", "minutes": 12, "routeId": "R4" }
+  ],
+  "routes": [
+    { "id": "R1", "name": "R1 (Sentral → Pasar Seni → Masjid Jamek)", "stopIds": ["S1","S2","S3"] },
+    { "id": "R2", "name": "R2 (Masjid Jamek → KLCC)", "stopIds": ["S3","S4"] },
+    { "id": "R3", "name": "R3 (Masjid Jamek → Bukit Bintang → KLCC)", "stopIds": ["S3","S5","S4"] },
+    { "id": "R4", "name": "R4 (Masjid Jamek → Titiwangsa → Sentral)", "stopIds": ["S3","S6","S1"] }
+  ]
+}
